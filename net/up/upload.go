@@ -38,7 +38,7 @@ func Upload(file *os.File, options *UploadOptions) (*UploadResult, error) {
 	fh.EncSect.Algo = options.Encrypt.Algo
 	br := reader.NewBlockReader(file, fsize, fh.ToBytes())
 	go upload(br, pw, w, options)
-	uploader := upApi.NewRobotUploader()
+	uploader := upApi.NewSzjcUploader()
 	req, _ := http.NewRequest("POST", uploader.URL, pr)
 	req.Header = uploader.Header.Clone()
 	req.Header.Set("Content-Type", w.FormDataContentType())

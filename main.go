@@ -55,7 +55,7 @@ func main() {
 
 	switch {
 	case versionCmd.Happened():
-		log.Infof("v" + Version)
+		log.Infof("v%s", Version)
 		os.Exit(0)
 	case uploadCmd.Happened():
 		if *uploadCompress && *uploadEncrypt {

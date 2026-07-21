@@ -11,7 +11,7 @@ import (
 //
 // Accepts: PNG, JPG, JPEG, DOC, DOCX, PDF.
 //
-// Limits: Up to 2GiB. Validates file extension and content.
+// Limits: Up to 10MiB. Validates file extension and content.
 type RobotUploader struct {
 	URL    string
 	Header http.Header
